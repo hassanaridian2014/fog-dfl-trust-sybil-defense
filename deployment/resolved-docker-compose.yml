@@ -1,0 +1,124 @@
+name: fog-dfl-deployment
+services:
+  fog-runtime:
+    build:
+      context: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment
+      dockerfile: Dockerfile
+    command:
+      - python
+      - fog_node_runtime.py
+    container_name: fogdfl-runtime
+    depends_on:
+      hardhat:
+        condition: service_started
+        required: true
+      mqtt:
+        condition: service_started
+        required: true
+    environment:
+      ENABLE_WEB3: "0"
+      MERKLE_BATCH_SIZE: "32"
+      MQTT_CA: /app/certs/ca.crt
+      MQTT_HOST: mqtt
+      MQTT_INPUT_TOPIC: iot/behavior
+      MQTT_OUTPUT_TOPIC: fog/trust_decisions
+      MQTT_PASSWORD: fog_password
+      MQTT_PORT: "8883"
+      MQTT_USERNAME: fog
+      RESET_BLOCKLIST: "1"
+      WEB3_ACCOUNT_INDEX: "0"
+      WEB3_PROVIDER: http://hardhat:8545
+    networks:
+      default: null
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment
+        target: /app
+        bind: {}
+  hardhat:
+    command:
+      - bash
+      - -lc
+      - npm install && npx hardhat node --hostname 0.0.0.0
+    container_name: fogdfl-hardhat
+    image: node:20-bookworm
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8545
+        published: "8545"
+        protocol: tcp
+    restart: unless-stopped
+    volumes:
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\hardhat
+        target: /chain
+        bind: {}
+    working_dir: /chain
+  hardhat-deploy:
+    command:
+      - bash
+      - -lc
+      - npm install && sleep 8 && npx hardhat compile && npx hardhat run scripts/deploy.js --network localhost
+    depends_on:
+      hardhat:
+        condition: service_started
+        required: true
+    environment:
+      OUTPUT_ROOT: /app
+    image: node:20-bookworm
+    networks:
+      default: null
+    restart: "no"
+    volumes:
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\hardhat
+        target: /chain
+        bind: {}
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment
+        target: /app
+        bind: {}
+    working_dir: /chain
+  mqtt:
+    container_name: fogdfl-mqtt
+    image: eclipse-mosquitto:2
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8883
+        published: "8883"
+        protocol: tcp
+    restart: unless-stopped
+    user: "0:0"
+    volumes:
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\mosquitto.conf
+        target: /mosquitto/config/mosquitto.conf
+        read_only: true
+        bind: {}
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\acl
+        target: /mosquitto/config/acl
+        read_only: true
+        bind: {}
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\passwords
+        target: /mosquitto/config/passwords
+        read_only: true
+        bind: {}
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\certs
+        target: /mosquitto/config/certs
+        read_only: true
+        bind: {}
+      - type: bind
+        source: \\wsl.localhost\Ubuntu\home\lenovo\fog-dfl-deployment\mosquitto-data
+        target: /mosquitto/data
+        bind: {}
+networks:
+  default:
+    name: fog-dfl-deployment_default

@@ -1,0 +1,14 @@
+{
+  "name": "fog-dfl-trust-contract",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "node": "hardhat node --hostname 0.0.0.0",
+    "deploy:docker": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:host": "hardhat run scripts/deploy.js --network host"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0"
+  }
+}

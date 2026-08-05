@@ -1,0 +1,37 @@
+{
+  "expected_nodes": 20,
+  "raw_event_count": 5957,
+  "raw_node_count": 19,
+  "runtime_result_count": 40,
+  "runtime_node_count": 20,
+  "network_metric_node_count": 19,
+  "missing_from_raw": [
+    "cooja_node_16"
+  ],
+  "missing_from_results": [
+    "cooja_node_10",
+    "cooja_node_11",
+    "cooja_node_12",
+    "cooja_node_13",
+    "cooja_node_14",
+    "cooja_node_15",
+    "cooja_node_16",
+    "cooja_node_17",
+    "cooja_node_18",
+    "cooja_node_19",
+    "cooja_node_2",
+    "cooja_node_20",
+    "cooja_node_21",
+    "cooja_node_3",
+    "cooja_node_4",
+    "cooja_node_5",
+    "cooja_node_6",
+    "cooja_node_7",
+    "cooja_node_8",
+    "cooja_node_9"
+  ],
+  "missing_from_network_metrics": [
+    "cooja_node_16"
+  ],
+  "pdr_uses_estimated_generated_packets": true
+}

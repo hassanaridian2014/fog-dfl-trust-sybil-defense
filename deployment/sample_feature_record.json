@@ -1,0 +1,21 @@
+{
+  "device_id": "sample_honest_device",
+  "fog_id": "fog_00",
+  "true_label": "honest",
+  "sent_total": 4.0,
+  "received_total": 3.0,
+  "protocol_diversity": 3.0,
+  "message_burstiness": 0.25,
+  "mqtt_ratio": 0.6,
+  "discovery_ratio": 0.1,
+  "protocol_entropy": 0.95,
+  "unique_peers": 5.0,
+  "dominant_protocol_ratio": 0.5,
+  "avg_latency": 35.0,
+  "latency_spike_ratio": 0.08,
+  "avg_msg_size": 180.0,
+  "avg_energy": 35.0,
+  "energy_variance": 4.0,
+  "avg_enr_similarity": 0.82,
+  "peer_overlap_ratio": 0.78
+}

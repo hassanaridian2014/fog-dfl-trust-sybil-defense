@@ -1,0 +1,53 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets/
+certs/
+passwords/
+acl
+deployment/acl
+deployment/passwords
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node.js and Hardhat
+node_modules/
+hardhat/node_modules/
+hardhat/cache/
+hardhat/artifacts/
+coverage/
+
+# Runtime and generated data
+evidence/
+mosquitto-data/
+mosquitto-log/
+*.log
+*.testlog
+*.pid
+*.sock
+blocked_devices.json
+contract_address.txt
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.sha256
+
+# Operating system
+.DS_Store
+Thumbs.db

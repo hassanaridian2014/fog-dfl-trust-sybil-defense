@@ -1,0 +1,46 @@
+
+==============================================================================
+SEED 42 | results=results_heldout_replay_seed42.csv | split=held_out_test_nodes_seed42.json
+Expected nodes: 45 | evaluated: 44
+Missing nodes: ['node_113']
+Unexpected nodes: []
+
+Node-level classification report:
+                 precision    recall  f1-score   support
+
+high_risk_sybil      0.938     1.000     0.968        15
+         honest      1.000     1.000     1.000        15
+ low_risk_sybil      1.000     0.929     0.963        14
+
+       accuracy                          0.977        44
+      macro avg      0.979     0.976     0.977        44
+   weighted avg      0.979     0.977     0.977        44
+
+Confusion matrix (rows=true, columns=predicted; labels=['high_risk_sybil', 'honest', 'low_risk_sybil']):
+[[15  0  0]
+ [ 0 15  0]
+ [ 1  0 13]]
+
+Windows per node: min=1, median=1, max=47
+
+Deployment metrics:
+Unique blockchain transactions: 0
+Mean gas used: 27593.15
+Mean blockchain latency: 1.84 ms
+Mean inference latency: 224.95 ms
+Mean end-to-end latency: 228.21 ms
+Mean CPU: 158.34%
+Mean memory: 461.05 MB
+Traceback (most recent call last):
+  File "/app/audit_results.py", line 145, in <module>
+    json_path = node_file(seed)
+                ^^^^^^^^^^^^^^^
+  File "/app/audit_results.py", line 65, in node_file
+    return find_existing(candidates)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/audit_results.py", line 35, in find_existing
+    raise FileNotFoundError(
+FileNotFoundError: None of these files exists:
+held_out_test_nodes_seed43.json
+heldout_test_nodes_seed43.json
+verified_node_split_seed43.json

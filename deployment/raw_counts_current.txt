@@ -1,0 +1,36 @@
+RAW EVENTS PER NODE
+device_id
+cooja_node_2       16
+cooja_node_3      666
+cooja_node_4      662
+cooja_node_5      605
+cooja_node_6      456
+cooja_node_7       24
+cooja_node_8       40
+cooja_node_9       10
+cooja_node_10      22
+cooja_node_11    4346
+cooja_node_12      66
+cooja_node_13      16
+cooja_node_14    5409
+cooja_node_15      11
+cooja_node_16      58
+cooja_node_17    3070
+cooja_node_18    1789
+cooja_node_19    2533
+cooja_node_20       4
+cooja_node_21       0
+
+Nodes below 100 events:
+device_id
+cooja_node_2     16
+cooja_node_7     24
+cooja_node_8     40
+cooja_node_9     10
+cooja_node_10    22
+cooja_node_12    66
+cooja_node_13    16
+cooja_node_15    11
+cooja_node_16    58
+cooja_node_20     4
+cooja_node_21     0

@@ -1,0 +1,85 @@
+{
+  "features": [
+    "sent_total",
+    "received_total",
+    "protocol_diversity",
+    "message_burstiness",
+    "mqtt_ratio",
+    "discovery_ratio",
+    "protocol_entropy",
+    "unique_peers",
+    "dominant_protocol_ratio",
+    "avg_latency",
+    "latency_spike_ratio",
+    "avg_msg_size",
+    "avg_energy",
+    "energy_variance",
+    "avg_enr_similarity",
+    "peer_overlap_ratio"
+  ],
+  "raw_labels": [
+    "honest",
+    "low_risk_sybil",
+    "high_risk_sybil"
+  ],
+  "ml_classes": [
+    "high_risk_sybil",
+    "honest",
+    "low_risk_sybil"
+  ],
+  "trust_states": [
+    "trusted",
+    "suspicious",
+    "low_risk_sybil",
+    "high_risk_sybil",
+    "malicious"
+  ],
+  "model_family": "base_cnn",
+  "input_dim": 16,
+  "n_classes": 3,
+  "default_fog_id": "fog_00",
+  "fog_ids": [
+    "fog_00",
+    "fog_01",
+    "fog_02",
+    "fog_03",
+    "fog_04"
+  ],
+  "dfl_topology": "two_hop",
+  "dfl_neighbors": {
+    "fog_00": [
+      "fog_01",
+      "fog_02",
+      "fog_03",
+      "fog_04"
+    ],
+    "fog_01": [
+      "fog_00",
+      "fog_02",
+      "fog_03",
+      "fog_04"
+    ],
+    "fog_02": [
+      "fog_00",
+      "fog_01",
+      "fog_03",
+      "fog_04"
+    ],
+    "fog_03": [
+      "fog_00",
+      "fog_01",
+      "fog_02",
+      "fog_04"
+    ],
+    "fog_04": [
+      "fog_00",
+      "fog_01",
+      "fog_02",
+      "fog_03"
+    ]
+  },
+  "dfl_consensus_local_weight": 0.4,
+  "window_events": 7,
+  "model_hash_sha256": "c3a6ef40a80c684cd0c35ec06399a9af41c8d367c404310af3fe71a49ca6d033",
+  "note": "Supervised detector is 3-class; suspicious/malicious are trust-layer states."
+}

@@ -1,0 +1,43 @@
+{
+  "source_notebook": "main experiment notebook integrated export",
+  "export_time_unix": 1783976231.6595337,
+  "export_network_size_requested": 300,
+  "export_actual_unique_nodes": 300,
+  "seed": 42,
+  "node_split_leakage_detected": false,
+  "deployment_ml_ready": true,
+  "dataset_validation_pass": true,
+  "dataset_validation_issues": [],
+  "missing_optional_attacks": [
+    "mimicry",
+    "stealth"
+  ],
+  "attack_coverage_note": "Real deployment validation requires none/spammer/flooder/evasive. Mimicry/stealth are optional simulator/future-extension attacks unless explicitly claimed as real-data coverage.",
+  "deployment_scope": "local_demo_with_runtime_enforcement; not a production field installation unless connected to real IoT gateway/MQTT ACL infrastructure",
+  "artifacts": [
+    "dfl_client_states.pt",
+    "model_dfl.pt",
+    "central_warm_start_model.pt",
+    "scaler.pkl",
+    "label_encoder.pkl",
+    "trust_fusion_rf.pkl",
+    "feature_config.json",
+    "trust_config.json",
+    "trust_fusion_config.json",
+    "deployment_export_metrics.json",
+    "deployment_manifest.json",
+    "fog_node_runtime.py",
+    "mqtt_device_simulator.py",
+    "web3_submit_trust.py",
+    "feature_extractor_runtime.py",
+    "model_definition.py",
+    "requirements.txt",
+    "docker-compose.yml",
+    "mosquitto.conf",
+    "hardhat/contracts/TrustContract.sol",
+    "hardhat/scripts/deploy.js",
+    "hardhat/scripts/measure_gas.js",
+    "hardhat/package.json",
+    "hardhat/hardhat.config.cjs"
+  ]
+}

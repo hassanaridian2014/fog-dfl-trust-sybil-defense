@@ -1,0 +1,6 @@
+{
+  "trusted_min": 0.72,
+  "suspicious_min": 0.5,
+  "malicious_disbelief_min": 0.88,
+  "uncertainty_suspicious_min": 0.18
+}

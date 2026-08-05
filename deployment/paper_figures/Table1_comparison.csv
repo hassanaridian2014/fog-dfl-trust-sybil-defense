@@ -1,0 +1,8 @@
+Method,MacroF1
+Base DFL,90.42
+Central CNN,93.47
+Repro DFL,93.67
+Fog-FL,93.59
+Kaggle Proposed,94.21
+Deploy 10-seed,94.87+/-2.80
+Cooja pilot,92.21

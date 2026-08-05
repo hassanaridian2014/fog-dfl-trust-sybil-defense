@@ -1,0 +1,40 @@
+{
+  "behavioural_evidence_weight": 0.8,
+  "dfl_weight": 0.2,
+  "enabled": true,
+  "final_trust_fusion_test_metrics_sanity": {
+    "accuracy": 94.6316,
+    "auc_macro": 99.2329,
+    "f1_macro": 93.7756,
+    "f1_weighted": 94.6965,
+    "precision_macro": 93.4833,
+    "recall_macro": 94.1552
+  },
+  "fusion_weight_dfl": 0.2,
+  "fusion_weight_rf": 0.8,
+  "official_method_name": "Proposed Fog-DFL Framework with Subjective Logic and Multi-Evidence Trust Fusion",
+  "raw_dfl_test_metrics_sanity": {
+    "accuracy": 92.233,
+    "auc_macro": 99.0591,
+    "f1_macro": 91.2364,
+    "f1_weighted": 92.4745,
+    "precision_macro": 90.8271,
+    "recall_macro": 92.2711
+  },
+  "rf_weight": 0.8,
+  "selected_on": "validation split only",
+  "selection_rule": "macro_f1_safe_recall_auc_balanced",
+  "sybil_boost": 1.0,
+  "validation_selection": {
+    "dfl_weight": 0.2,
+    "rf_weight": 0.8,
+    "selection_score": 1.1131280125532088,
+    "sybil_boost": 1.0,
+    "val_accuracy": 0.9562811289429994,
+    "val_auc": 0.9934727552298527,
+    "val_f1": 0.940180634766742,
+    "val_precision": 0.9364083029914921,
+    "val_recall": 0.9446635923670929,
+    "val_sybil_recall": 0.6296611804037546
+  }
+}

@@ -1,0 +1,58 @@
+=== COOJA COVERAGE ===
+Raw events: 5957 | nodes: 19
+Runtime results: 40 | nodes: 20
+Network metrics: 19 | nodes: 19
+Missing from raw: ['cooja_node_16']
+Missing from runtime results: ['cooja_node_10', 'cooja_node_11', 'cooja_node_12', 'cooja_node_13', 'cooja_node_14', 'cooja_node_15', 'cooja_node_16', 'cooja_node_17', 'cooja_node_18', 'cooja_node_19', 'cooja_node_2', 'cooja_node_20', 'cooja_node_21', 'cooja_node_3', 'cooja_node_4', 'cooja_node_5', 'cooja_node_6', 'cooja_node_7', 'cooja_node_8', 'cooja_node_9']
+Missing from network metrics: ['cooja_node_16']
+
+=== RESULT ROWS PER NODE ===
+device_id
+high_risk_sybil_device_008    2
+high_risk_sybil_device_009    2
+high_risk_sybil_device_018    2
+high_risk_sybil_device_019    2
+honest_device_000             2
+honest_device_001             2
+honest_device_002             2
+honest_device_003             2
+honest_device_004             2
+honest_device_010             2
+honest_device_011             2
+honest_device_012             2
+honest_device_013             2
+honest_device_014             2
+low_risk_sybil_device_005     2
+low_risk_sybil_device_006     2
+low_risk_sybil_device_007     2
+low_risk_sybil_device_015     2
+low_risk_sybil_device_016     2
+low_risk_sybil_device_017     2
+
+Cooja window Macro-F1: 11.11%
+                 precision    recall  f1-score   support
+
+high_risk_sybil      0.200     1.000     0.333         8
+         honest      0.000     0.000     0.000        20
+ low_risk_sybil      0.000     0.000     0.000        12
+
+       accuracy                          0.200        40
+      macro avg      0.067     0.333     0.111        40
+   weighted avg      0.040     0.200     0.067        40
+
+Confusion labels=['high_risk_sybil', 'honest', 'low_risk_sybil']
+[[ 8  0  0]
+ [20  0  0]
+ [12  0  0]]
+
+=== NETWORK METRICS ===
+pdr_percent: mean=9.05 | median=8.00 | min=2.21 | max=22.94
+packet_loss_percent: mean=90.95 | median=92.00 | min=77.06 | max=97.79
+avg_behavior_latency_ms: mean=57.16 | median=37.82 | min=28.67 | max=130.13
+avg_energy_feature: mean=55.78 | median=41.43 | min=26.50 | max=78.50
+final_energest_cpu: zero values=100.0%
+final_energest_lpm: zero values=100.0%
+final_energest_tx: zero values=0.0%
+final_energest_rx: zero values=0.0%
+
+Saved: cooja_audit_v2_summary.json

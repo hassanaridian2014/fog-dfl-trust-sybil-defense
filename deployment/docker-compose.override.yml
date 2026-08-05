@@ -1,0 +1,8 @@
+services:
+  fog-runtime:
+    user: "1000:1000"
+    environment:
+      ENABLE_WEB3: "0"
+      RESET_BLOCKLIST: "1"
+      WEB3_PROVIDER: "http://hardhat:8545"
+      MERKLE_BATCH_SIZE: "32"

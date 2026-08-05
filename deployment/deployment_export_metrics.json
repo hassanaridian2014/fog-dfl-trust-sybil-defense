@@ -1,0 +1,18 @@
+{
+  "raw_dfl": {
+    "accuracy": 92.233,
+    "precision_macro": 90.8271,
+    "recall_macro": 92.2711,
+    "f1_macro": 91.2364,
+    "f1_weighted": 92.4745,
+    "auc_macro": 99.0591
+  },
+  "fog_dfl_trust_fusion": {
+    "accuracy": 94.6316,
+    "precision_macro": 93.4833,
+    "recall_macro": 94.1552,
+    "f1_macro": 93.7756,
+    "f1_weighted": 94.6965,
+    "auc_macro": 99.2329
+  }
+}

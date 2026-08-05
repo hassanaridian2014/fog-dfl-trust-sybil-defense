@@ -1,0 +1,62 @@
+services:
+  mqtt:
+    image: eclipse-mosquitto:2
+    container_name: fogdfl-mqtt
+    user: "0:0"
+    ports:
+      - "8883:8883"
+    volumes:
+      - ./mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./acl:/mosquitto/config/acl:ro
+      - ./passwords:/mosquitto/config/passwords:ro
+      - ./certs:/mosquitto/config/certs:ro
+      - ./mosquitto-data:/mosquitto/data
+    restart: unless-stopped
+
+  hardhat:
+    image: node:20-bookworm
+    container_name: fogdfl-hardhat
+    working_dir: /chain
+    command: bash -lc "npm install && npx hardhat node --hostname 0.0.0.0"
+    ports:
+      - "8545:8545"
+    volumes:
+      - ./hardhat:/chain
+    restart: unless-stopped
+
+  hardhat-deploy:
+    image: node:20-bookworm
+    working_dir: /chain
+    depends_on:
+      - hardhat
+    command: bash -lc "npm install && sleep 8 && npx hardhat compile && npx hardhat run scripts/deploy.js --network localhost"
+    volumes:
+      - ./hardhat:/chain
+      - ./:/app
+    environment:
+      OUTPUT_ROOT: /app
+    restart: "no"
+
+  fog-runtime:
+    build: .
+    container_name: fogdfl-runtime
+    depends_on:
+      - mqtt
+      - hardhat
+    environment:
+      MQTT_HOST: mqtt
+      MQTT_PORT: "8883"
+      MQTT_USERNAME: fog
+      MQTT_PASSWORD: fog_password
+      MQTT_CA: /app/certs/ca.crt
+      MQTT_INPUT_TOPIC: iot/behavior
+      MQTT_OUTPUT_TOPIC: fog/trust_decisions
+      RESET_BLOCKLIST: "1"
+      ENABLE_WEB3: "${ENABLE_WEB3:-0}"
+      WEB3_PROVIDER: http://hardhat:8545
+      WEB3_ACCOUNT_INDEX: "0"
+      MERKLE_BATCH_SIZE: "32"
+    volumes:
+      - ./:/app
+    command: python fog_node_runtime.py
+    restart: unless-stopped

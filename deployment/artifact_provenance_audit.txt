@@ -1,0 +1,493 @@
+=== SOFTWARE ===
+scikit-learn: 1.6.1
+
+=== DATASET ===
+Path: /app/sybil_iiot_dataset_full.csv
+Exists: True
+SHA256: d57f6a35eb815046faa4892bc66fcf95b305a70527901f244677095a8d9f4450
+
+=== SERIALIZED ARTIFACTS ===
+
+scaler.pkl
+Class: sklearn.preprocessing._data.RobustScaler
+center_: [3.0000000e+00 4.0000000e+00 3.0000000e+00 2.2776512e-02 4.2857143e-01
+ 1.4285715e-01 1.4488156e+00 6.0000000e+00 5.7142860e-01 5.4787144e-02
+ 1.4285715e-01 4.4242856e+02 7.3360001e+01 9.2098877e+01 4.6414286e-01
+ 2.8571430e-01]
+scale_: [3.00000000e+00 3.00000000e+00 1.00000000e+00 3.16079790e-02
+ 2.85714298e-01 1.42857149e-01 6.93536162e-01 3.00000000e+00
+ 1.42857164e-01 1.74371451e-02 1.42857149e-01 1.62999969e+02
+ 1.87257118e+01 1.21605186e+02 2.03171432e-01 7.14285731e-01]
+n_features_in_: 16
+
+label_encoder.pkl
+Class: sklearn.preprocessing._label.LabelEncoder
+classes_: ['high_risk_sybil' 'honest' 'low_risk_sybil']
+
+=== RELEVANT FILES ===
+deployment_manifest.json
+feature_config.json
+hardhat/hardhat.config.cjs
+hardhat/node_modules/@ethereumjs/rlp/dist/tsconfig.prod.cjs.tsbuildinfo
+hardhat/node_modules/@ethereumjs/rlp/dist/tsconfig.prod.esm.tsbuildinfo
+hardhat/node_modules/@ethereumjs/util/dist/tsconfig.prod.cjs.tsbuildinfo
+hardhat/node_modules/@ethereumjs/util/dist/tsconfig.prod.esm.tsbuildinfo
+hardhat/node_modules/@nomicfoundation/edr/src/config.rs
+hardhat/node_modules/@nomicfoundation/edr/src/solidity_tests/config.rs
+hardhat/node_modules/@nomicfoundation/hardhat-chai-matchers/src/tsconfig.json
+hardhat/node_modules/@nomicfoundation/hardhat-ignition/tsconfig.json
+hardhat/node_modules/@nomicfoundation/hardhat-ignition-ethers/tsconfig.json
+hardhat/node_modules/@nomicfoundation/hardhat-toolbox/src/tsconfig.json
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/blockscout.chain-config.d.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/blockscout.chain-config.d.ts.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/blockscout.chain-config.js
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/blockscout.chain-config.js.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/chain-config.d.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/chain-config.d.ts.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/chain-config.js
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/chain-config.js.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/config.d.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/config.d.ts.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/config.js
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/config.js.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/solc/metadata.d.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/solc/metadata.d.ts.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/solc/metadata.js
+hardhat/node_modules/@nomicfoundation/hardhat-verify/internal/solc/metadata.js.map
+hardhat/node_modules/@nomicfoundation/hardhat-verify/src/internal/blockscout.chain-config.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/src/internal/chain-config.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/src/internal/config.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/src/internal/solc/metadata.ts
+hardhat/node_modules/@nomicfoundation/hardhat-verify/src/tsconfig.json
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/chain-config.d.ts
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/chain-config.d.ts.map
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/chain-config.js
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/chain-config.js.map
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/defaultConfig.d.ts
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/defaultConfig.d.ts.map
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/defaultConfig.js
+hardhat/node_modules/@nomicfoundation/ignition-core/dist/src/internal/defaultConfig.js.map
+hardhat/node_modules/@nomicfoundation/ignition-core/tsconfig.json
+hardhat/node_modules/@nomicfoundation/ignition-ui/tsconfig.node.tsbuildinfo
+hardhat/node_modules/@nomicfoundation/ignition-ui/vite.config.d.ts
+hardhat/node_modules/@nomicfoundation/ignition-ui/vite.config.js
+hardhat/node_modules/@tsconfig/node10/tsconfig.json
+hardhat/node_modules/@tsconfig/node12/tsconfig.json
+hardhat/node_modules/@tsconfig/node14/tsconfig.json
+hardhat/node_modules/@tsconfig/node16/tsconfig.json
+hardhat/node_modules/@typechain/hardhat/dist/config.d.ts
+hardhat/node_modules/@typechain/hardhat/dist/config.js
+hardhat/node_modules/@typechain/hardhat/dist/config.js.map
+hardhat/node_modules/@types/form-data/types-metadata.json
+hardhat/node_modules/aes-js/tsconfig.base.json
+hardhat/node_modules/aes-js/tsconfig.commonjs.json
+hardhat/node_modules/aes-js/tsconfig.esm.json
+hardhat/node_modules/ajv/dist/vocabularies/jtd/metadata.d.ts
+hardhat/node_modules/ajv/dist/vocabularies/jtd/metadata.js
+hardhat/node_modules/ajv/dist/vocabularies/jtd/metadata.js.map
+hardhat/node_modules/ajv/dist/vocabularies/metadata.d.ts
+hardhat/node_modules/ajv/dist/vocabularies/metadata.js
+hardhat/node_modules/ajv/dist/vocabularies/metadata.js.map
+hardhat/node_modules/ajv/lib/vocabularies/jtd/metadata.ts
+hardhat/node_modules/ajv/lib/vocabularies/metadata.ts
+hardhat/node_modules/antlr4ts/atn/ATNConfig.d.ts
+hardhat/node_modules/antlr4ts/atn/ATNConfig.js
+hardhat/node_modules/antlr4ts/atn/ATNConfig.js.map
+hardhat/node_modules/antlr4ts/atn/ATNConfigSet.d.ts
+hardhat/node_modules/antlr4ts/atn/ATNConfigSet.js
+hardhat/node_modules/antlr4ts/atn/ATNConfigSet.js.map
+hardhat/node_modules/antlr4ts/atn/OrderedATNConfigSet.d.ts
+hardhat/node_modules/antlr4ts/atn/OrderedATNConfigSet.js
+hardhat/node_modules/antlr4ts/atn/OrderedATNConfigSet.js.map
+hardhat/node_modules/available-typed-arrays/tsconfig.json
+hardhat/node_modules/axios/lib/core/mergeConfig.js
+hardhat/node_modules/axios/lib/helpers/resolveConfig.js
+hardhat/node_modules/boxen/node_modules/type-fest/source/tsconfig-json.d.ts
+hardhat/node_modules/call-bind-apply-helpers/tsconfig.json
+hardhat/node_modules/call-bound/tsconfig.json
+hardhat/node_modules/chai/lib/chai/config.js
+hardhat/node_modules/define-data-property/tsconfig.json
+hardhat/node_modules/dunder-proto/tsconfig.json
+hardhat/node_modules/es-define-property/tsconfig.json
+hardhat/node_modules/es-errors/tsconfig.json
+hardhat/node_modules/es-object-atoms/tsconfig.json
+hardhat/node_modules/es-set-tostringtag/tsconfig.json
+hardhat/node_modules/estraverse/.editorconfig
+hardhat/node_modules/eth-gas-reporter/.circleci/config.yml
+hardhat/node_modules/eth-gas-reporter/.unlock-protocol.config.json
+hardhat/node_modules/eth-gas-reporter/lib/config.js
+hardhat/node_modules/eth-gas-reporter/mock/buidler.config.js
+hardhat/node_modules/eth-gas-reporter/mock/config-template.js
+hardhat/node_modules/ethers/rollup.config.mjs
+hardhat/node_modules/ethjs-unit/internals/webpack/webpack.config.js
+hardhat/node_modules/fast-uri/eslint.config.js
+hardhat/node_modules/fast-uri/tsconfig.json
+hardhat/node_modules/fastq/eslint.config.js
+hardhat/node_modules/fastq/test/tsconfig.json
+hardhat/node_modules/for-each/.editorconfig
+hardhat/node_modules/for-each/tsconfig.json
+hardhat/node_modules/get-proto/tsconfig.json
+hardhat/node_modules/gopd/tsconfig.json
+hardhat/node_modules/hardhat/config.d.ts
+hardhat/node_modules/hardhat/config.d.ts.map
+hardhat/node_modules/hardhat/config.js
+hardhat/node_modules/hardhat/config.js.map
+hardhat/node_modules/hardhat/internal/core/config/config-env.d.ts
+hardhat/node_modules/hardhat/internal/core/config/config-env.d.ts.map
+hardhat/node_modules/hardhat/internal/core/config/config-env.js
+hardhat/node_modules/hardhat/internal/core/config/config-env.js.map
+hardhat/node_modules/hardhat/internal/core/config/config-loading.d.ts
+hardhat/node_modules/hardhat/internal/core/config/config-loading.d.ts.map
+hardhat/node_modules/hardhat/internal/core/config/config-loading.js
+hardhat/node_modules/hardhat/internal/core/config/config-loading.js.map
+hardhat/node_modules/hardhat/internal/core/config/config-resolution.d.ts
+hardhat/node_modules/hardhat/internal/core/config/config-resolution.d.ts.map
+hardhat/node_modules/hardhat/internal/core/config/config-resolution.js
+hardhat/node_modules/hardhat/internal/core/config/config-resolution.js.map
+hardhat/node_modules/hardhat/internal/core/config/config-validation.d.ts
+hardhat/node_modules/hardhat/internal/core/config/config-validation.d.ts.map
+hardhat/node_modules/hardhat/internal/core/config/config-validation.js
+hardhat/node_modules/hardhat/internal/core/config/config-validation.js.map
+hardhat/node_modules/hardhat/internal/core/config/default-config.d.ts
+hardhat/node_modules/hardhat/internal/core/config/default-config.d.ts.map
+hardhat/node_modules/hardhat/internal/core/config/default-config.js
+hardhat/node_modules/hardhat/internal/core/config/default-config.js.map
+hardhat/node_modules/hardhat/internal/core/jsonrpc/types/output/metadata.d.ts
+hardhat/node_modules/hardhat/internal/core/jsonrpc/types/output/metadata.d.ts.map
+hardhat/node_modules/hardhat/internal/core/jsonrpc/types/output/metadata.js
+hardhat/node_modules/hardhat/internal/core/jsonrpc/types/output/metadata.js.map
+hardhat/node_modules/hardhat/sample-projects/javascript/hardhat.config.js
+hardhat/node_modules/hardhat/sample-projects/javascript-esm/hardhat.config.cjs
+hardhat/node_modules/hardhat/sample-projects/typescript/hardhat.config.ts
+hardhat/node_modules/hardhat/sample-projects/typescript/tsconfig.json
+hardhat/node_modules/hardhat/sample-projects/typescript-viem/hardhat.config.ts
+hardhat/node_modules/hardhat/sample-projects/typescript-viem/tsconfig.json
+hardhat/node_modules/hardhat/src/config.ts
+hardhat/node_modules/hardhat/src/internal/core/config/config-env.ts
+hardhat/node_modules/hardhat/src/internal/core/config/config-loading.ts
+hardhat/node_modules/hardhat/src/internal/core/config/config-resolution.ts
+hardhat/node_modules/hardhat/src/internal/core/config/config-validation.ts
+hardhat/node_modules/hardhat/src/internal/core/config/default-config.ts
+hardhat/node_modules/hardhat/src/internal/core/jsonrpc/types/output/metadata.ts
+hardhat/node_modules/hardhat/src/types/config.ts
+hardhat/node_modules/hardhat/types/config.d.ts
+hardhat/node_modules/hardhat/types/config.d.ts.map
+hardhat/node_modules/hardhat/types/config.js
+hardhat/node_modules/hardhat/types/config.js.map
+hardhat/node_modules/has-symbols/tsconfig.json
+hardhat/node_modules/has-tostringtag/tsconfig.json
+hardhat/node_modules/hasown/eslint.config.mjs
+hardhat/node_modules/hasown/tsconfig.json
+hardhat/node_modules/is-callable/.editorconfig
+hardhat/node_modules/is-hex-prefixed/.editorconfig
+hardhat/node_modules/is-typed-array/.editorconfig
+hardhat/node_modules/is-typed-array/tsconfig.json
+hardhat/node_modules/jsonschema/.editorconfig
+hardhat/node_modules/keccak/src/libkeccak-64/KeccakP-1600-opt64-config.h
+hardhat/node_modules/lodash/fp/split.js
+hardhat/node_modules/lodash/split.js
+hardhat/node_modules/lru_map/tsconfig.json
+hardhat/node_modules/math-intrinsics/tsconfig.json
+hardhat/node_modules/mocha/lib/cli/config.js
+hardhat/node_modules/mocha/lib/cli/run-option-metadata.js
+hardhat/node_modules/node-addon-api/.editorconfig
+hardhat/node_modules/number-to-bn/.editorconfig
+hardhat/node_modules/number-to-bn/internals/webpack/webpack.config.js
+hardhat/node_modules/obliterator/split.d.ts
+hardhat/node_modules/obliterator/split.js
+hardhat/node_modules/pbkdf2/tsconfig.json
+hardhat/node_modules/possible-typed-array-names/tsconfig.json
+hardhat/node_modules/qs/.editorconfig
+hardhat/node_modules/qs/eslint.config.mjs
+hardhat/node_modules/resolve/.editorconfig
+hardhat/node_modules/reusify/eslint.config.js
+hardhat/node_modules/reusify/tsconfig.json
+hardhat/node_modules/sc-istanbul/lib/config.js
+hardhat/node_modules/secp256k1/src/secp256k1/configure.ac
+hardhat/node_modules/secp256k1/src/secp256k1/src/basic-config.h
+hardhat/node_modules/set-function-length/tsconfig.json
+hardhat/node_modules/side-channel/.editorconfig
+hardhat/node_modules/side-channel/tsconfig.json
+hardhat/node_modules/side-channel-list/.editorconfig
+hardhat/node_modules/side-channel-list/tsconfig.json
+hardhat/node_modules/side-channel-map/.editorconfig
+hardhat/node_modules/side-channel-map/tsconfig.json
+hardhat/node_modules/side-channel-weakmap/.editorconfig
+hardhat/node_modules/side-channel-weakmap/tsconfig.json
+hardhat/node_modules/strip-hex-prefix/.editorconfig
+hardhat/node_modules/sync-request/tsconfig.json
+hardhat/node_modules/table/dist/src/injectHeaderConfig.d.ts
+hardhat/node_modules/table/dist/src/injectHeaderConfig.js
+hardhat/node_modules/table/dist/src/injectHeaderConfig.js.map
+hardhat/node_modules/table/dist/src/makeRangeConfig.d.ts
+hardhat/node_modules/table/dist/src/makeRangeConfig.js
+hardhat/node_modules/table/dist/src/makeRangeConfig.js.map
+hardhat/node_modules/table/dist/src/makeStreamConfig.d.ts
+hardhat/node_modules/table/dist/src/makeStreamConfig.js
+hardhat/node_modules/table/dist/src/makeStreamConfig.js.map
+hardhat/node_modules/table/dist/src/makeTableConfig.d.ts
+hardhat/node_modules/table/dist/src/makeTableConfig.js
+hardhat/node_modules/table/dist/src/makeTableConfig.js.map
+hardhat/node_modules/table/dist/src/schemas/config.json
+hardhat/node_modules/table/dist/src/schemas/streamConfig.json
+hardhat/node_modules/table/dist/src/validateConfig.d.ts
+hardhat/node_modules/table/dist/src/validateConfig.js
+hardhat/node_modules/table/dist/src/validateConfig.js.map
+hardhat/node_modules/table/dist/src/validateSpanningCellConfig.d.ts
+hardhat/node_modules/table/dist/src/validateSpanningCellConfig.js
+hardhat/node_modules/table/dist/src/validateSpanningCellConfig.js.map
+hardhat/node_modules/ts-command-line-args/jest.config.js
+hardhat/node_modules/ts-command-line-args/tsconfig.build.json
+hardhat/node_modules/ts-command-line-args/tsconfig.json
+hardhat/node_modules/ts-node/dist/configuration.d.ts
+hardhat/node_modules/ts-node/dist/configuration.js
+hardhat/node_modules/ts-node/dist/configuration.js.map
+hardhat/node_modules/ts-node/dist/tsconfig-schema.d.ts
+hardhat/node_modules/ts-node/dist/tsconfig-schema.js
+hardhat/node_modules/ts-node/dist/tsconfig-schema.js.map
+hardhat/node_modules/ts-node/dist/tsconfigs.d.ts
+hardhat/node_modules/ts-node/dist/tsconfigs.js
+hardhat/node_modules/ts-node/dist/tsconfigs.js.map
+hardhat/node_modules/ts-node/node10/tsconfig.json
+hardhat/node_modules/ts-node/node12/tsconfig.json
+hardhat/node_modules/ts-node/node14/tsconfig.json
+hardhat/node_modules/ts-node/node16/tsconfig.json
+hardhat/node_modules/ts-node/tsconfig.schema.json
+hardhat/node_modules/ts-node/tsconfig.schemastore-schema.json
+hardhat/node_modules/type-fest/source/tsconfig-json.d.ts
+hardhat/node_modules/typed-array-buffer/tsconfig.json
+hardhat/node_modules/web3-utils/tsconfig.json
+hardhat/node_modules/web3-utils/types/tsconfig.json
+hardhat/node_modules/which-typed-array/.editorconfig
+hardhat/node_modules/which-typed-array/eslint.config.mjs
+hardhat/node_modules/which-typed-array/tsconfig.json
+pre_cooja_patch_backup_20260714_061928/hardhat/hardhat.config.cjs
+trust_config.json
+trust_fusion_config.json
+
+=== JSON PROVENANCE VALUES ===
+
+--- deployment_manifest.json ---
+export_network_size_requested: 300
+export_actual_unique_nodes: 300
+seed: 42
+node_split_leakage_detected: False
+dataset_validation_pass: True
+dataset_validation_issues: []
+missing_optional_attacks: ['mimicry', 'stealth']
+artifacts: ['dfl_client_states.pt', 'model_dfl.pt', 'central_warm_start_model.pt', 'scaler.pkl', 'label_encoder.pkl', 'trust_fusion_rf.pkl', 'feature_config.json', 'trust_config.json', 'trust_fusion_config.json', 'deployment_export_metrics.json', 'deployment_manifest.json', 'fog_node_runtime.py', 'mqtt_device_simulator.py', 'web3_submit_trust.py', 'feature_extractor_runtime.py', 'model_definition.py', 'requirements.txt', 'docker-compose.yml', 'mosquitto.conf', 'hardhat/contracts/TrustContract.sol', 'hardhat/scripts/deploy.js', 'hardhat/scripts/measure_gas.js', 'hardhat/package.json', 'hardhat/hardhat.config.cjs']
+
+--- feature_config.json ---
+features: ['sent_total', 'received_total', 'protocol_diversity', 'message_burstiness', 'mqtt_ratio', 'discovery_ratio', 'protocol_entropy', 'unique_peers', 'dominant_protocol_ratio', 'avg_latency', 'latency_spike_ratio', 'avg_msg_size', 'avg_energy', 'energy_variance', 'avg_enr_similarity', 'peer_overlap_ratio']
+raw_labels: ['honest', 'low_risk_sybil', 'high_risk_sybil']
+ml_classes: ['high_risk_sybil', 'honest', 'low_risk_sybil']
+trust_states: ['trusted', 'suspicious', 'low_risk_sybil', 'high_risk_sybil', 'malicious']
+fog_ids: ['fog_00', 'fog_01', 'fog_02', 'fog_03', 'fog_04']
+dfl_neighbors.fog_00: ['fog_01', 'fog_02', 'fog_03', 'fog_04']
+dfl_neighbors.fog_01: ['fog_00', 'fog_02', 'fog_03', 'fog_04']
+dfl_neighbors.fog_02: ['fog_00', 'fog_01', 'fog_03', 'fog_04']
+dfl_neighbors.fog_03: ['fog_00', 'fog_01', 'fog_02', 'fog_04']
+dfl_neighbors.fog_04: ['fog_00', 'fog_01', 'fog_02', 'fog_03']
+model_hash_sha256: c3a6ef40a80c684cd0c35ec06399a9af41c8d367c404310af3fe71a49ca6d033
+
+--- hardhat/node_modules/@nomicfoundation/hardhat-chai-matchers/src/tsconfig.json ---
+compilerOptions.rootDirs: ['.']
+compilerOptions.types: ['node', 'chai']
+include: ['./**/*.ts']
+exclude: []
+references: [{'path': '../../hardhat-core/src'}, {'path': '../../hardhat-ethers/src'}]
+
+--- hardhat/node_modules/@nomicfoundation/hardhat-ignition/tsconfig.json ---
+references: [{'path': '../hardhat-ignition-core'}, {'path': '../hardhat-core'}, {'path': '../hardhat-network-helpers'}, {'path': '../hardhat-verify'}, {'path': '../hardhat-ignition-ui/tsconfig.node.json'}]
+
+--- hardhat/node_modules/@nomicfoundation/hardhat-ignition-ethers/tsconfig.json ---
+references: [{'path': '../hardhat-ignition-core'}, {'path': '../hardhat-ignition'}, {'path': '../hardhat-ethers'}, {'path': '../hardhat-core'}]
+
+--- hardhat/node_modules/@nomicfoundation/hardhat-toolbox/src/tsconfig.json ---
+compilerOptions.rootDirs: ['.']
+include: ['./**/*.ts']
+exclude: []
+references: [{'path': '../../hardhat-core/src'}, {'path': '../../hardhat-chai-matchers'}, {'path': '../../hardhat-network-helpers'}, {'path': '../../hardhat-ethers/src'}, {'path': '../../hardhat-verify/src'}]
+
+--- hardhat/node_modules/@nomicfoundation/hardhat-verify/src/tsconfig.json ---
+compilerOptions.rootDirs: ['.']
+include: ['./**/*.ts']
+exclude: []
+references: [{'path': '../../hardhat-core/src'}, {'path': '../../hardhat-ethers/src'}]
+
+--- hardhat/node_modules/@nomicfoundation/ignition-core/tsconfig.json ---
+references: [{'path': '../hardhat-core'}]
+
+--- hardhat/node_modules/@tsconfig/node10/tsconfig.json ---
+compilerOptions.lib: ['es2018']
+
+--- hardhat/node_modules/@tsconfig/node12/tsconfig.json ---
+compilerOptions.lib: ['es2019', 'es2020.promise', 'es2020.bigint', 'es2020.string']
+
+--- hardhat/node_modules/@tsconfig/node14/tsconfig.json ---
+compilerOptions.lib: ['es2020']
+
+--- hardhat/node_modules/@tsconfig/node16/tsconfig.json ---
+compilerOptions.lib: ['es2021']
+
+--- hardhat/node_modules/@types/form-data/types-metadata.json ---
+libraryDependencies: ['node']
+moduleDependencies: ['stream']
+globals: ['FormData']
+declaredModules: ['form-data']
+files: ['index.d.ts']
+
+--- hardhat/node_modules/aes-js/tsconfig.base.json ---
+compilerOptions.lib: ['es2015', 'es5', 'dom']
+include: ['./src.ts/*.ts']
+exclude: []
+
+--- hardhat/node_modules/available-typed-arrays/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 5 (char 29)
+
+--- hardhat/node_modules/call-bind-apply-helpers/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/call-bound/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 6 column 2 (char 100)
+
+--- hardhat/node_modules/define-data-property/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 5 (char 29)
+
+--- hardhat/node_modules/dunder-proto/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/es-define-property/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/es-errors/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 3 (char 26)
+
+--- hardhat/node_modules/es-object-atoms/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 6 column 2 (char 107)
+
+--- hardhat/node_modules/es-set-tostringtag/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/fastq/test/tsconfig.json ---
+files: ['./example.ts']
+
+--- hardhat/node_modules/for-each/tsconfig.json ---
+READ ERROR: Expecting value: line 7 column 2 (char 89)
+
+--- hardhat/node_modules/get-proto/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 4 column 3 (char 58)
+
+--- hardhat/node_modules/gopd/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/has-symbols/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 6 column 2 (char 108)
+
+--- hardhat/node_modules/has-tostringtag/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 5 (char 29)
+
+--- hardhat/node_modules/hasown/tsconfig.json ---
+READ ERROR: Expecting value: line 5 column 3 (char 68)
+
+--- hardhat/node_modules/is-typed-array/tsconfig.json ---
+READ ERROR: Expecting value: line 5 column 2 (char 63)
+
+--- hardhat/node_modules/lru_map/tsconfig.json ---
+compilerOptions.lib: ['es6', 'dom']
+files: ['tstest.ts']
+
+--- hardhat/node_modules/math-intrinsics/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 1 (char 34)
+
+--- hardhat/node_modules/pbkdf2/tsconfig.json ---
+compilerOptions.maxNodeModuleJsDepth: 0
+exclude: ['coverage', 'bench', 'test/bundle.js']
+
+--- hardhat/node_modules/possible-typed-array-names/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/reusify/tsconfig.json ---
+files: ['./reusify.d.ts']
+
+--- hardhat/node_modules/set-function-length/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/side-channel/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/side-channel-list/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/side-channel-map/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/side-channel-weakmap/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/table/dist/src/schemas/config.json ---
+properties.header.required: ['content']
+properties.spanningCells.items.required: ['row', 'col']
+
+--- hardhat/node_modules/table/dist/src/schemas/streamConfig.json ---
+required: ['columnDefault', 'columnCount']
+
+--- hardhat/node_modules/ts-command-line-args/tsconfig.build.json ---
+exclude: ['src/**/*.spec.ts', 'dist', 'src/example/**/*']
+
+--- hardhat/node_modules/ts-command-line-args/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 9 (char 35)
+
+--- hardhat/node_modules/ts-node/node12/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 3 column 1 (char 49)
+
+--- hardhat/node_modules/ts-node/tsconfig.schema.json ---
+definitions.TsConfigOptions.properties.compilerOptions.allOf: [{'$ref': 'https://schemastore.azurewebsites.net/schemas/json/tsconfig.json#definitions/compilerOptionsDefinition/properties/compilerOptions'}]
+definitions.TsConfigOptions.properties.experimentalSpecifierResolution.enum: ['explicit', 'node']
+definitions.TsConfigOptions.properties.ignore.default: ['(?:^|/)node_modules/']
+definitions.TsConfigOptions.properties.ignoreDiagnostics.items.type: ['string', 'number']
+definitions.TsConfigOptions.properties.transpiler.anyOf: [{'items': [{'type': 'string'}, {'additionalProperties': True, 'properties': {}, 'type': 'object'}], 'maxItems': 2, 'minItems': 2, 'type': 'array'}, {'type': 'string'}]
+definitions.TsConfigSchema.allOf: [{'$ref': 'https://schemastore.azurewebsites.net/schemas/json/tsconfig.json'}]
+
+--- hardhat/node_modules/ts-node/tsconfig.schemastore-schema.json ---
+allOf: [{'$ref': '#/definitions/compilerOptionsDefinition'}, {'$ref': '#/definitions/compileOnSaveDefinition'}, {'$ref': '#/definitions/typeAcquisitionDefinition'}, {'$ref': '#/definitions/extendsDefinition'}, {'$ref': '#/definitions/watchOptionsDefinition'}, {'$ref': '#/definitions/buildOptionsDefinition'}, {'$ref': '#/definitions/tsNodeDefinition'}, {'anyOf': [{'$ref': '#/definitions/filesDefinition'}, {'$ref': '#/definitions/excludeDefinition'}, {'$ref': '#/definitions/includeDefinition'}, {'$ref': '#/definitions/referencesDefinition'}]}]
+definitions.extendsDefinition.properties.extends.oneOf: [{'default': '', 'type': 'string'}, {'default': [], 'items': {'type': 'string'}, 'type': 'array'}]
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.declarationDir.type: ['string', 'null']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.tsBuildInfoFile.type: ['string', 'null']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.jsx.enum: ['preserve', 'react', 'react-jsx', 'react-jsxdev', 'react-native']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.module.anyOf: [{'enum': ['CommonJS', 'AMD', 'System', 'UMD', 'ES6', 'ES2015', 'ES2020', 'ESNext', 'None', 'ES2022', 'Node16', 'NodeNext']}, {'pattern': '^([Cc][Oo][Mm][Mm][Oo][Nn][Jj][Ss]|[AaUu][Mm][Dd]|[Ss][Yy][Ss][Tt][Ee][Mm]|[Ee][Ss]([356]|20(1[567]|2[02])|[Nn][Ee][Xx][Tt])|[Nn][Oo][dD][Ee]16|[Nn][Oo][Dd][Ee][Nn][Ee][Xx][Tt]|[Nn][Oo][Nn][Ee])$'}]
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.moduleResolution.anyOf: [{'enum': ['Classic', 'Node', 'Node10', 'Node16', 'NodeNext', 'Bundler'], 'markdownEnumDescriptions': ['It’s recommended to use `"Node16"` instead', 'Deprecated, use `"Node10"` in TypeScript 5.0+ instead', 'It’s recommended to use `"Node16"` instead', 'This is the recommended setting for libraries and Node.js applications', 'This is the recommended setting for libraries and Node.js applications', 'This is the recommended setting in TypeScript 5.0+ for applications that use a bundler']}, {'pattern': '^(([Nn]ode)|([Nn]ode1[06])|([Nn]ode[Nn]ext)|([Cc]lassic)|([Bb]undler))$'}]
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.newLine.anyOf: [{'enum': ['crlf', 'lf']}, {'pattern': '^(CRLF|LF|crlf|lf)$'}]
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.target.anyOf: [{'enum': ['ES3', 'ES5', 'ES6', 'ES2015', 'ES2016', 'ES2017', 'ES2018', 'ES2019', 'ES2020', 'ES2021', 'ES2022', 'ES2023', 'ESNext']}, {'pattern': '^([Ee][Ss]([356]|(20(1[56789]|2[0123]))|[Nn][Ee][Xx][Tt]))$'}]
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.fallbackPolling.enum: ['fixedPollingInterval', 'priorityPollingInterval', 'dynamicPriorityPolling', 'fixedInterval', 'priorityInterval', 'dynamicPriority', 'fixedChunkSize']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.watchDirectory.enum: ['useFsEvents', 'fixedPollingInterval', 'dynamicPriorityPolling', 'fixedChunkSizePolling']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.watchFile.enum: ['fixedPollingInterval', 'priorityPollingInterval', 'dynamicPriorityPolling', 'useFsEvents', 'useFsEventsOnParentDirectory', 'fixedChunkSizePolling']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.lib.items.anyOf: [{'enum': ['ES5', 'ES6', 'ES2015', 'ES2015.Collection', 'ES2015.Core', 'ES2015.Generator', 'ES2015.Iterable', 'ES2015.Promise', 'ES2015.Proxy', 'ES2015.Reflect', 'ES2015.Symbol.WellKnown', 'ES2015.Symbol', 'ES2016', 'ES2016.Array.Include', 'ES2017', 'ES2017.Intl', 'ES2017.Object', 'ES2017.SharedMemory', 'ES2017.String', 'ES2017.TypedArrays', 'ES2018', 'ES2018.AsyncGenerator', 'ES2018.AsyncIterable', 'ES2018.Intl', 'ES2018.Promise', 'ES2018.Regexp', 'ES2019', 'ES2019.Array', 'ES2019.Intl', 'ES2019.Object', 'ES2019.String', 'ES2019.Symbol', 'ES2020', 'ES2020.BigInt', 'ES2020.Promise', 'ES2020.String', 'ES2020.Symbol.WellKnown', 'ESNext', 'ESNext.Array', 'ESNext.AsyncIterable', 'ESNext.BigInt', 'ESNext.Intl', 'ESNext.Promise', 'ESNext.String', 'ESNext.Symbol', 'DOM', 'DOM.Iterable', 'ScriptHost', 'WebWorker', 'WebWorker.ImportScripts', 'Webworker.Iterable', 'ES7', 'ES2021', 'ES2020.SharedMemory', 'ES2020.Intl', 'ES2020.Date', 'ES2020.Number', 'ES2021.Promise', 'ES2021.String', 'ES2021.WeakRef', 'ESNext.WeakRef', 'ES2021.Intl', 'ES2022', 'ES2022.Array', 'ES2022.Error', 'ES2022.Intl', 'ES2022.Object', 'ES2022.String', 'ES2022.SharedMemory', 'ES2022.RegExp', 'ES2023', 'ES2023.Array', 'Decorators', 'Decorators.Legacy', 'ES2017.Date', 'ES2023.Collection', 'ESNext.Decorators', 'ESNext.Disposable']}, {'pattern': '^[Ee][Ss]5|[Ee][Ss]6|[Ee][Ss]7$'}, {'pattern': '^[Ee][Ss]2015(\\.([Cc][Oo][Ll][Ll][Ee][Cc][Tt][Ii][Oo][Nn]|[Cc][Oo][Rr][Ee]|[Gg][Ee][Nn][Ee][Rr][Aa][Tt][Oo][Rr]|[Ii][Tt][Ee][Rr][Aa][Bb][Ll][Ee]|[Pp][Rr][Oo][Mm][Ii][Ss][Ee]|[Pp][Rr][Oo][Xx][Yy]|[Rr][Ee][Ff][Ll][Ee][Cc][Tt]|[Ss][Yy][Mm][Bb][Oo][Ll]\\.[Ww][Ee][Ll][Ll][Kk][Nn][Oo][Ww][Nn]|[Ss][Yy][Mm][Bb][Oo][Ll]))?$'}, {'pattern': '^[Ee][Ss]2016(\\.[Aa][Rr][Rr][Aa][Yy]\\.[Ii][Nn][Cc][Ll][Uu][Dd][Ee])?$'}, {'pattern': '^[Ee][Ss]2017(\\.([Ii][Nn][Tt][Ll]|[Oo][Bb][Jj][Ee][Cc][Tt]|[Ss][Hh][Aa][Rr][Ee][Dd][Mm][Ee][Mm][Oo][Rr][Yy]|[Ss][Tt][Rr][Ii][Nn][Gg]|[Tt][Yy][Pp][Ee][Dd][Aa][Rr][Rr][Aa][Yy][Ss]|[Dd][Aa][Tt][Ee]))?$'}, {'pattern': '^[Ee][Ss]2018(\\.([Aa][Ss][Yy][Nn][Cc][Gg][Ee][Nn][Ee][Rr][Aa][Tt][Oo][Rr]|[Aa][Ss][Yy][Nn][Cc][Ii][Tt][Ee][Rr][Aa][Bb][Ll][Ee]|[Ii][Nn][Tt][Ll]|[Pp][Rr][Oo][Mm][Ii][Ss][Ee]|[Rr][Ee][Gg][Ee][Xx][Pp]))?$'}, {'pattern': '^[Ee][Ss]2019(\\.([Aa][Rr][Rr][Aa][Yy]|[Ii][Nn][Tt][Ll]|[Oo][Bb][Jj][Ee][Cc][Tt]|[Ss][Tt][Rr][Ii][Nn][Gg]|[Ss][Yy][Mm][Bb][Oo][Ll]))?$'}, {'pattern': '^[Ee][Ss]2020(\\.([Bb][Ii][Gg][Ii][Nn][Tt]|[Pp][Rr][Oo][Mm][Ii][Ss][Ee]|[Ss][Tt][Rr][Ii][Nn][Gg]|[Ss][Yy][Mm][Bb][Oo][Ll]\\.[Ww][Ee][Ll][Ll][Kk][Nn][Oo][Ww][Nn]|[Ss][Hh][Aa][Rr][Ee][Dd][Mm][Ee][Mm][Oo][Rr][Yy]|[Ii][Nn][Tt][Ll]|[Dd][Aa][Tt][Ee]|[Nn][Uu][Mm][Bb][Ee][Rr]))?$'}, {'pattern': '^[Ee][Ss]2021(\\.([Ii][Nn][Tt][Ll]|[Pp][Rr][Oo][Mm][Ii][Ss][Ee]|[Ss][Tt][Rr][Ii][Nn][Gg]|[Ww][Ee][Aa][Kk][Rr][Ee][Ff]))?$'}, {'pattern': '^[Ee][Ss]2022(\\.([Aa][Rr][Rr][Aa][Yy]|[Ee][Rr][Rr][Oo][Rr]|[Ii][Nn][Tt][Ll]|[Oo][Bb][Jj][Ee][Cc][Tt]|[Ss][Tt][Rr][Ii][Nn][Gg]|[Ss][Hh][Aa][Rr][Ee][Dd][Mm][Ee][Mm][Oo][Rr][Yy]|[Rr][Ee][Gg][Ee][Xx][Pp]))?$'}, {'pattern': '^[Ee][Ss]2023(\\.([Aa][Rr][Rr][Aa][Yy]|[Cc][Oo][Ll][Ll][Ee][Cc][Tt][Ii][Oo][Nn]))?$'}, {'pattern': '^[Ee][Ss][Nn][Ee][Xx][Tt](\\.([Aa][Rr][Rr][Aa][Yy]|[Aa][Ss][Yy][Nn][Cc][Ii][Tt][Ee][Rr][Aa][Bb][Ll][Ee]|[Bb][Ii][Gg][Ii][Nn][Tt]|[Ii][Nn][Tt][Ll]|[Pp][Rr][Oo][Mm][Ii][Ss][Ee]|[Ss][Tt][Rr][Ii][Nn][Gg]|[Ss][Yy][Mm][Bb][Oo][Ll]|[Ww][Ee][Aa][Kk][Rr][Ee][Ff]|[Dd][Ee][Cc][Oo][Rr][Aa][Tt][Oo][Rr][Ss]|[Dd][Ii][Ss][Pp][Oo][Ss][Aa][Bb][Ll][Ee]))?$'}, {'pattern': '^[Dd][Oo][Mm](\\.[Ii][Tt][Ee][Rr][Aa][Bb][Ll][Ee])?$'}, {'pattern': '^[Ss][Cc][Rr][Ii][Pp][Tt][Hh][Oo][Ss][Tt]$'}, {'pattern': '^[Ww][Ee][Bb][Ww][Oo][Rr][Kk][Ee][Rr](\\.([Ii][Mm][Pp][Oo][Rr][Tt][Ss][Cc][Rr][Ii][Pp][Tt][Ss]|[Ii][Tt][Ee][Rr][Aa][Bb][Ll][Ee]))?$'}, {'pattern': '^[Dd][Ee][Cc][Oo][Rr][Aa][Tt][Oo][Rr][Ss](\\.([Ll][Ee][Gg][Aa][Cc][Yy]))?$'}]
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.moduleDetection.enum: ['auto', 'legacy', 'force']
+definitions.compilerOptionsDefinition.properties.compilerOptions.properties.importsNotUsedAsValues.enum: ['remove', 'preserve', 'error']
+definitions.tsNodeDefinition.properties.ts-node.properties.compilerOptions.allOf: [{'$ref': '#/definitions/compilerOptionsDefinition/properties/compilerOptions'}]
+definitions.tsNodeDefinition.properties.ts-node.properties.experimentalSpecifierResolution.enum: ['explicit', 'node']
+definitions.tsNodeDefinition.properties.ts-node.properties.ignore.default: ['(?:^|/)node_modules/']
+definitions.tsNodeDefinition.properties.ts-node.properties.ignoreDiagnostics.items.type: ['string', 'number']
+definitions.tsNodeDefinition.properties.ts-node.properties.transpiler.anyOf: [{'items': [{'type': 'string'}, {'additionalProperties': True, 'properties': {}, 'type': 'object'}], 'maxItems': 2, 'minItems': 2, 'type': 'array'}, {'type': 'string'}]
+
+--- hardhat/node_modules/typed-array-buffer/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 2 (char 79)
+
+--- hardhat/node_modules/web3-utils/tsconfig.json ---
+include: ['./src']
+
+--- hardhat/node_modules/web3-utils/types/tsconfig.json ---
+compilerOptions.lib: ['es6']
+compilerOptions.paths.web3-utils: ['.']
+
+--- hardhat/node_modules/which-typed-array/tsconfig.json ---
+READ ERROR: Expecting property name enclosed in double quotes: line 5 column 3 (char 84)
+
+--- trust_fusion_config.json ---
+validation_selection.val_accuracy: 0.9562811289429994
+validation_selection.val_auc: 0.9934727552298527
+validation_selection.val_f1: 0.940180634766742
+validation_selection.val_precision: 0.9364083029914921
+validation_selection.val_recall: 0.9446635923670929
+validation_selection.val_sybil_recall: 0.6296611804037546

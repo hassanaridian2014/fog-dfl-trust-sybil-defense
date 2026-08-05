@@ -1,0 +1,13 @@
+.venv/
+pre_cooja_patch_backup_*/
+hardhat/node_modules/
+node_modules/
+mosquitto-data/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+*.log
+live_deployment_results.csv
+cooja_raw_events.csv
+cooja_network_metrics.csv

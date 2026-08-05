@@ -1,0 +1,7 @@
+services:
+  fog-runtime:
+    environment:
+      ENABLE_WEB3: "1"
+      ENFORCE_LOCAL_BLOCKLIST: "0"
+      RESET_BLOCKLIST: "1"
+      MERKLE_BATCH_SIZE: "32"

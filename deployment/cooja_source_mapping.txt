@@ -1,0 +1,8 @@
+cooja_project/sybil-node.c:46:  etimer_set(&timer, CLOCK_SECOND + (random_rand() % CLOCK_SECOND));
+cooja_project/sybil-node.c:52:      const char *label = label_for_node(node_id);
+cooja_project/sybil-node.c:53:      const char *attack = attack_for_node(node_id);
+cooja_project/sybil-node.c:54:      unsigned high = (node_id % 20) >= 15;
+cooja_project/sybil-node.c:55:      unsigned sybil = (node_id % 20) >= 10;
+cooja_project/sybil-node.c:65:        "{\"timestamp\":%lu,\"device_id\":\"cooja_node_%u\","
+cooja_project/sybil-node.c:73:        (unsigned long)clock_seconds(), node_id, label, attack,
+cooja_project/sybil-node.c:86:      ((node_id % 20) >= 10) ? CLOCK_SECOND / 2 + 1 : CLOCK_SECOND * 2
