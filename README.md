@@ -20,7 +20,6 @@ policy enforcement for Sybil defense in Industrial IoT environments.
 
 - Original dataset size: 300 nodes
 - Evaluation seeds: 42, 43, 44, 45, and 46
-- Held-out nodes per seed: 45
 - Total evaluation scope: 225 node-seed evaluations
 
 ## Detector Classes
